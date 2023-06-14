@@ -1,0 +1,22 @@
+<!-- <img style="transform: translate(-50%);left: 50%;position: relative;" src="https://s3-ap-south-1.amazonaws.com/trt-blog-ghost/2020/03/angular-4-pragmatycznie-40-638.jpg">
+ -->
+
+ <section id="main-container">
+
+    <div class="container-title-centered-h1">
+        <h1 class="hh1" [ngClass]="evidenziato ?'testo-evidenziato' :'' " (click)="onEvidenziazione()" style="cursor: pointer;">
+            Welcome to Stackwebapp</h1>
+    </div>
+     <div class="container-title-centered-p">
+             <p class="testo" 
+        [ngStyle]="{'background-color': evidenziato === true ? 'dodgerblue': '#201e1e'}">
+
+            Lorem ipsum dolorsit amet, consectetuer adipiscing elit.Consectetuer adipiscing elit.
+            Consectetuer adipiscing elit.Consectetuer adipiscing elit.Consectetuer adipiscing elit.Consectetuer adipiscing elit.Consectetuer
+
+        </p> 
+
+    </div> 
+    <br>
+
+    <app-carousel></app-carousel>

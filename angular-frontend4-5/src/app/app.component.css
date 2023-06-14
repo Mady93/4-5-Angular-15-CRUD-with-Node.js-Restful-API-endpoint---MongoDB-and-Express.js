@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&family=Satisfy&family=Source+Serif+Pro:ital,wght@1,300&display=swap');
+
+h1 {
+    /*  font-family: 'Jacques Francois', serif;  */
+    font-weight: bold;
+    font-size: 40px;
+    font-family: 'Satisfy', cursive, 'Jacques Francois', serif;
+    /* font-family: 'Source Serif Pro', serif; */
+}
+
+.is-invalid {
+   border: 2px solid rgb(211, 48, 48);
+   background-color: #ffffff;
+}
+
+.is-valid {
+   border: 2px solid rgb(0, 211, 46);
+   background-color: rgb(173, 223, 173);
+}
+
+.error {
+   color: rgb(0, 0, 0);
+   border: 2px solid red;
+   background-color: rgb(218, 199, 199);
+   display: inline-block;
+   margin-bottom: 10px;
+}
+
+form {
+   display: inline-block;
+}
+
+
+.my-2 {
+   float: right !important;
+   margin-top: 0 !important;
+   margin-bottom: 0 !important;
+   margin-left: 13%;
+   margin-right: 2px;
+   position: relative;
+}
+
+.nav1{
+   margin-left: 50px; 
+}
+
+.nav2{
+   margin-left: 50px;
+}
+
+.nav3{
+   margin-left: 50px;
+}
+
+.my-0{
+   float: right !important;
+margin-top: 0 !important;
+margin-bottom: 0 !important;
+margin-left: 34%;
+margin-right: 2px;
+position: relative;
+}
+
+.d-flex{
+   background-color: rgb(240, 86, 86)!important;
+   color: white;
+}

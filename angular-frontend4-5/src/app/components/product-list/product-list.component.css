@@ -1,0 +1,94 @@
+thead {
+    background-color: dodgerblue !important;
+}
+
+
+th {
+    background-color: transparent;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+.add {
+    all: unset;
+    border: 1px solid lightgreen;
+    border-radius: 5px 0px 0px 5px;
+    padding: 3px;
+    /* background: #aefaae;
+    color: green; */
+    background: rgb(0, 128, 255);
+    color: white;
+    width: 48px;
+    text-align: center;
+}
+
+
+.rem {
+    all: unset;
+    /* border: 1px solid salmon; */
+    border-radius: 0px 5px 5px 0px;
+    padding: 3px;
+    /* background: rgb(245, 169, 169);
+    color: red; */
+    border: 1px solid rgb(0, 195, 255);
+    background: rgb(145, 76, 99);
+    color: white;
+    width: 48px;
+    text-align: center;
+}
+
+
+
+
+/* .add {
+    all: unset;
+}
+
+.add {
+    background-image: url('../../../assets/img/edit.png');
+    border-radius: 5px 5px 5px 5px;
+    width: 20px;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 14px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+
+.rem {
+    all: unset;
+}
+
+.rem {
+    background-image: url('../../../assets/img/39220.png');
+    border-radius: 5px 5px 5px 5px;
+    width: 3px;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 16px 13px;
+    border: none;
+    cursor: pointer;
+    margin-left: 10px;
+} */
+
+
+
+
+
+
+
+.table {
+    text-align: center !important;
+    /*   margin-top: 100px;*/
+}

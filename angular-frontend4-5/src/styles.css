@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+
+
+body{
+   font-family: 'Montserrat', sans-serif;
+ }
+ 
+ footer{
+    color: dodgerblue !important;
+    height: 100px;
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: black;
+    margin-top: 10% !important;
+  }
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ ngb-carousel.carousel.slide{
+ margin-top: -19px;
+ margin-bottom: 20px;
+ 
+ 
+ .carousel-caption{
+   top: 26rem;
+ 
+   h3{
+     font-family: "Homemade Apple",cursive;
+     font-size: 40px;
+     text-shadow: black 2px 3px 3px; 
+   }
+ 
+   h2{
+     font-size: 20px;
+     text-shadow: black 2px 2px 3px;
+     font-weight: lighter;
+   }
+
+ }
+ }
+ 
+ .carousel-control-next-icon, .carousel-control-prev-icon{
+ opacity: 1, im !important;
+ }
+ 
+ .carousel-control-next-icon, .carousel-control-prev-icon{
+   width: 4rem;
+   height: 4rem;
+ }
+ 
+
+body{
+background-color: #201e1e!important;
+color: white!important;
+} 
+
+
+svg.svg-inline--fa.fa-plate-wheat {
+color: dodgerblue!important;
+}
+
+svg.svg-inline--fa.fa-plate-wheat:hover {
+color: white!important;
+}
+
+
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+
+.bg-dark {
+  --bs-bg-opacity: unset!important;
+}
+
+

@@ -1,0 +1,31 @@
+
+<ngb-carousel *ngIf="images.length> 1; else noSlide" [interval]="5000">
+
+  <ng-template ngbSlide *ngFor="let image of images; let i=index">
+
+    <div class="picsum-img-wrapper">
+      <img [src]="path + image.id + '.jpg'" [alt]="image.label" />
+    </div>
+
+    <div class="carousel-caption">
+      <h3>{{ images[i].label}}</h3>
+      <h2 *ngIf="images.length === i + 1">Ultima immagine dello slide</h2>
+    </div>
+
+  </ng-template>
+</ngb-carousel>
+
+<ng-template #noSlide> 
+ <!--reference template. è un riferimento per if   ---else -->
+  <div class="variabilePercorso2">
+    <img [src]="path + images[0].id +'.jpg'" [alt]="" images[0].label />
+  </div>
+</ng-template> 
+
+<!-- <ngb-carousel>
+  <ng-template ngbSlide>
+    <div class="picsum-img-wrapper">
+      <img src="../../../assets/img/carousel-1.jpg" alt="Descrizione dell'immagine">
+    </div>
+  </ng-template>
+</ngb-carousel> -->

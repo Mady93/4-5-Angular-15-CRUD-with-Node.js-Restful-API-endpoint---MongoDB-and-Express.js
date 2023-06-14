@@ -1,0 +1,67 @@
+#main-container {
+    width: 100%;
+
+    p {
+        font-size: 21px;
+    }
+
+    .container-title-centered-h1 {
+        margin: 0 auto;
+        width: 447px;
+
+        h1 {
+            font-size: 35px;
+        }
+
+        ;
+    }
+
+    .container-title-centered-p {
+        margin: 0 auto;
+        width: 1078px;
+
+        .testo {
+            font-size: 15px;
+        }
+    }
+
+}
+
+.container-title:hover {
+    box-shadow: 0px 0px 5px 2px dodgerblue !important
+}
+
+
+.hh1 {
+    font-size: 40px;
+    background: linear-gradient(#eee, dodgerblue);
+    -webkit-background-clip: text;
+    /* Per Chrome e Safari */
+    -webkit-text-fill-color: transparent;
+    /* Per Chrome e Safari */
+    background-clip: text;
+    /* Alternativa CSS puro */
+    -webkit-text-fill-color: transparent;
+    /* Per Chrome e Safari */
+    text-align: center;
+}
+
+
+
+/* Stili per dispositivi mobili */
+@media screen and (max-width: 375px) {
+    /* Stili CSS per dispositivi mobili (es. iPhone X) */
+  }
+  
+  /* Stili per tablet */
+  @media screen and (min-width: 768px) and (max-width: 1023px) {
+    /* Stili CSS per tablet (es. iPad) */
+  }
+  
+  /* Stili per desktop */
+  @media screen and (min-width: 1024px) {
+    /* Stili CSS per desktop (es. Monitor Full HD) */
+  }
+
+
+  

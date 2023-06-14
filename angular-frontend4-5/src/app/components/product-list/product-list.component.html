@@ -1,0 +1,32 @@
+<div>
+  <img src="{{path}}" style="width: 30%; position: relative; left: 50%; transform: translate(-50%);">
+</div>
+<table class="table">
+  <thead class="thead-dark">
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Title</th>
+      <th scope="col">Description</th>
+      <th scope="col">Price</th>
+      <th scope="col">Company</th>
+      <th scope="col"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let product of products">
+      <td scope="row">{{product._id}}</td>
+      <td scope="row"><a routerLink="/product-edit/{{product._id}}">{{product.title}}</a></td>
+      <td scope="row"><a routerLink="/product-edit/{{product._id}}">{{product.description}}</a></td>
+      <td scope="row"><a routerLink="/product-edit/{{product._id}}">{{product.price | currency:'EUR':'symbol'}}</a></td>
+      <td scope="row"><a routerLink="/product-edit/{{product._id}}">{{product.company}}</a></td>
+      <td scope="row">
+        <input class="add" type="button" routerLink="/product-edit/{{product._id}}" value="Edit" />
+        <input class="rem" type="button" (click)="deleteById(product._id)" value="Delete" />
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="error">
+  <p>{{error|json}}</p>
+</div>
