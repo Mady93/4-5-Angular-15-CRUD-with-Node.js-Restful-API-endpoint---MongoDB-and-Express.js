@@ -53,11 +53,11 @@ exports.findAll = (req, res) => {
 exports.findOne = (req, res) => {
   Product.findById(req.params._id)
     .then(product => {
-      if (!product) {
+     /*  if (!product) {
         return res.status(404).send({
           message: 'Not found product by id ' + req.params._id
         });
-      }
+      } */
       res.send(product);
     })
     .catch(err => {
